@@ -22,3 +22,12 @@ The notebook builds a TensorFlow/Keras neural network to classify handwritten di
 [Open notebook in Google Colab](https://colab.research.google.com/github/Hemant0108/-Neural-Networks-/blob/main/MNIST_Handwritten_Digit_Classification_Assignment.ipynb)
 
 The first run may take a few minutes while TensorFlow downloads MNIST and trains the model.
+
+
+## Assignment: Fashion MNIST Fully Connected Neural Network
+
+**Notebook:** [Fashion_MNIST_Fully_Connected_NN_Assignment.ipynb](./Fashion_MNIST_Fully_Connected_NN_Assignment.ipynb)
+
+Covers Fashion MNIST class distribution, preprocessing, a fully connected neural network, SGD training, validation curves, test evaluation, and sample predictions.
+
+[Open this notebook in Google Colab](https://colab.research.google.com/github/Hemant0108/-Neural-Networks-/blob/main/Fashion_MNIST_Fully_Connected_NN_Assignment.ipynb)
