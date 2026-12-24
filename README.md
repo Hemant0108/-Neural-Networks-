@@ -31,3 +31,11 @@ The first run may take a few minutes while TensorFlow downloads MNIST and trains
 Covers Fashion MNIST class distribution, preprocessing, a fully connected neural network, SGD training, validation curves, test evaluation, and sample predictions.
 
 [Open this notebook in Google Colab](https://colab.research.google.com/github/Hemant0108/-Neural-Networks-/blob/main/Fashion_MNIST_Fully_Connected_NN_Assignment.ipynb)
+
+## Assignment: Cats vs Dogs CNN
+
+**Notebook:** [Cats_vs_Dogs_CNN_Assignment_Fixed.ipynb](./Cats_vs_Dogs_CNN_Assignment_Fixed.ipynb)
+
+Covers dataset preparation, image augmentation, convolutional layers, SGD training, evaluation, and image predictions. The notebook includes saved execution outputs, including an interrupted training run.
+
+[Open this notebook in Google Colab](https://colab.research.google.com/github/Hemant0108/-Neural-Networks-/blob/main/Cats_vs_Dogs_CNN_Assignment_Fixed.ipynb)
